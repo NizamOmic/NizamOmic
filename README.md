@@ -4,11 +4,18 @@
 
 Centre for Omic Sciences, Islamia College Peshawar, Pakistan
 
-I develop affordable PCR-based tests for leukemia, for settings where sequencing is too costly for routine use. My background is in clinical laboratory science, and I am building on it with bioinformatics and machine learning in Python and R.
+I develop affordable PCR-based tests for leukemia, for settings where sequencing is too costly for routine use. I trained in clinical laboratory science and have worked in hospital and reference laboratories in Pakistan, so I approach molecular assays with the patient sample and the routine lab in mind.
 
 > **Seeking a fully funded PhD position** in molecular oncology, cancer genomics or molecular diagnostics. I am also open to research collaborations and molecular laboratory roles.
 
 [Website](https://nizamuddin-mphil-scholar.netlify.app/) · [ORCID](https://orcid.org/0009-0002-2081-4653) · [Email](mailto:nizamuddinghawri02@gmail.com)
+
+## What I bring to a research group
+
+- **Molecular assay work:** PCR, qPCR and multiplex RT-PCR, from primer design and nucleic acid extraction to optimization and troubleshooting.
+- **Clinical laboratory experience:** molecular TB diagnostics, hematology, microbiology and blood bank work in hospital and reference laboratories.
+- **Diagnostic evaluation:** co-author of a peer-reviewed study on the diagnostic performance of GeneXpert MTB/RIF.
+- **Data analysis:** Python, R and SPSS for statistics, sequence analysis and machine learning.
 
 ## Current research
 
@@ -38,6 +45,16 @@ Ullah A, Mahmood A, Haroon M, **Uddin N**, Aiman U, Khan AS, Miroslava H. Evalua
 - **Hayatabad Medical Complex, Peshawar (2023):** microbiology and routine hematology
 - **Lady Reading Hospital, Peshawar (2022):** molecular biology, hematology, clinical pathology, serology and blood bank
 
+## Additional training
+
+- **Molecular biology (P.A.C.E.® modules):** basic science, laboratory practice, nucleic acid extraction, PCR and real-time PCR
+- **Laboratory safety (P.A.C.E.®):** fundamentals of laboratory safety
+- **Data privacy:** Privacy Law and HIPAA, University of Pennsylvania via Coursera, 2026
+
 ## Research interests
 
 Cancer genomics · AML diagnostics · PCR assay development · Machine learning in omics · Translational laboratory medicine
+
+## Contact
+
+I welcome messages about PhD openings, collaborations and laboratory roles: [nizamuddinghawri02@gmail.com](mailto:nizamuddinghawri02@gmail.com)
