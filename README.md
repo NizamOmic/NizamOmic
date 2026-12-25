@@ -12,14 +12,7 @@ I develop affordable PCR-based tests for leukemia, for settings where sequencing
 
 ## Current research
 
-**Cost-Effective PCR-Based Diagnostic Assays for Acute Myeloid Leukemia in Khyber Pakhtunkhwa**
-MPhil thesis, 2025–2027 (in progress). Supervisor: Dr. Muhammad Fahim. Co-supervisor: Dr. Khizar Abdullah.
-
-- **Aim:** establish a first regional molecular baseline for AML and reduce reliance on costly send-out and NGS testing.
-- **Gene fusions:** *RUNX1::RUNX1T1*, *CBFB::MYH11*, *DEK::NUP214*, *RBM15::MRTFA*, *KMT2A::AFF1*, *KMT2A::MLLT3*, *KAT6A::CREBBP*, *BCR::ABL1*
-- **Mutations:** *NPM1* and *FLT3*-ITD
-- **Design:** cross-sectional study of about 150 newly diagnosed patients.
-- **Methods:** RNA and gDNA extraction, multiplex RT-PCR, fragment analysis, validation against reference-laboratory samples, and correlation with ELN-2022 risk categories.
+**PCR-based molecular diagnostics for acute myeloid leukemia** (MPhil thesis, in progress). Developing affordable assays for AML diagnosis and risk stratification in Khyber Pakhtunkhwa. Details will follow after publication.
 
 ## Publication
 
